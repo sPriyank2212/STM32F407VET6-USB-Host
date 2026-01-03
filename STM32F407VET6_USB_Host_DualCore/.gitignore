@@ -1,0 +1,24 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE specific files
+.metadata/
+.project~
+.cproject~
+
+# Temporary files
+*~
+*.swp
+*.swo
+
+# Generated files
+*.d
+*.lst
